@@ -3,7 +3,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [Conference in the Cloud Home Page](http://www.perlconference.us/tpc-2020-cloud/)
 * [[Links To Slides|Links-To-Slides]]
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
-* [Now Hiring|Now-Hiring]
+* [[Now Hiring|Now-Hiring]]
 
 ## Hackathons
 
