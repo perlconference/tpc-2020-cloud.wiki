@@ -4,7 +4,7 @@ Are you company that wants to employ more perl developers? Please add your name 
 
 # Companies who are hiring right now.
 
-## cPanel, LLC
+## [cPanel, LLC](https://jobs.cpanel.net/)
 
 ## [ActiveState](https://grnh.se/772329f92us)
 
