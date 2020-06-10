@@ -10,6 +10,4 @@ Are you company that wants to employ more perl developers? Please add your name 
 
 [We are hiring remotes for several Build Engineer positions](https://grnh.se/772329f92us). We're open to applications from anyone around the world as long as they are available to work on a roughly North American schedule.
 
-...
-
 ## Your company here
