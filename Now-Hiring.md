@@ -14,6 +14,6 @@ Are you company that wants to employ more developers? Please add your name to th
 
 Perceptyx is a place for those who always look ahead. We will be hiring throughout 2020, so check out our careers page for upcoming opportunities!
 
-## [Endurance Group](https://careers.endurance.com/pages/endurance-search?category_2=Engineering)
+## [Endurance International Group](https://careers.endurance.com/pages/endurance-search?category_2=Engineering)
 
 ## Your company here
