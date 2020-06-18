@@ -7,3 +7,4 @@ I propose meeting on the 25th at 6:30 EDT ?
 Attendees:
 
   * yanick
+  * jacoby
