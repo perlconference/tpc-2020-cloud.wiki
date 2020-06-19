@@ -7,6 +7,7 @@ Are you company that wants to employ more developers? Please add your name to th
 ## [cPanel, LLC](https://jobs.cpanel.net/)
 
 ## [ActiveState](https://grnh.se/772329f92us)
+## [Exceleron Software - India](https://hasjob.co/exceleron.com/bh3pg)
 
 [We are hiring remotes for several Build Engineer positions](https://grnh.se/772329f92us). We're open to applications from anyone around the world as long as they are available to work on a roughly North American schedule.
 
