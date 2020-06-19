@@ -4,7 +4,12 @@ Are you company that wants to employ more developers? Please add your name to th
 
 # Companies who are hiring right now.
 
-## [cPanel, LLC](https://jobs.cpanel.net/)
+## [cPanel, LLC](https://job.listings.cpanel.net/?utm_source=perlconf&amp;utm_medium=referral&amp;utm_campaign=perlspon2020)
+
+cPanel is a US-based company that, for the last 20+ years, has led the industry in web hosting automation software. cPanel &amp; WHM specializes in simple server management tasks, white-label customization, robust security options, system monitoring, and scaling your hosting accounts.
+
+Developed in Perl and working in the SCRUM development methodology, cPanel seeks highly motivated development team members in their Houston location. cPanel hires people who do what they love and makes sure they love where they work. We are looking for Perl Developers, Linux Technical and Quality Assurance Analysts, Systems Administrators, Angular 7, UX/UI, PHP Application and Software Developers, and more. Apply today to join our team! Visit [our website](https://job.listings.cpanel.net/?utm_source=perlconf&amp;utm_medium=referral&amp;utm_campaign=perlspon2020) for open positions.
+
 
 ## [ActiveState](https://grnh.se/772329f92us)
 ## [Exceleron Software - India](https://hasjob.co/exceleron.com/bh3pg)
