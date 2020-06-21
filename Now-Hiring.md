@@ -12,10 +12,12 @@ Developed in Perl and working in the SCRUM development methodology, cPanel seeks
 
 
 ## [ActiveState](https://grnh.se/772329f92us)
+
+[We are hiring remotes for several Build Engineer positions](https://grnh.se/772329f92us). We're open to applications from anyone around the world as long as they are available to work on a roughly North American schedule.
+
+
 ## [Exceleron Software - India](https://hasjob.co/exceleron.com/bh3pg)
 [Exceleron Software](https://www.exceleron.com) LLC is a software development company specializing in hosted applications for the prepaid utility industry. Founded in 1999, Exceleron originally focused on developing a prepaid alternative for the telecommunication industry. Since 2004, the company has concentrated on meeting the needs of electric service providers.
-[We are hiring remotes for several Build Engineer positions](https://grnh.se/772329f92us). We're open to applications from anyone around the world as long as they are available to work on a roughly North American schedule.
-[We are hiring remotes for several Build Engineer positions](https://grnh.se/772329f92us). We're open to applications from anyone around the world as long as they are available to work on a roughly North American schedule.
 
 ## [Perceptyx](https://go.perceptyx.com/careers)
 
