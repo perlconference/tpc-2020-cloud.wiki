@@ -29,7 +29,7 @@ Perceptyx is a place for those who always look ahead. We will be hiring througho
 
 At OpusVL we develop open source ERP applications for businesses who aspire to lead their industries, but find that their software needs are not met by "off the shelf" tools or applications. Working collaboratively with them, we design a solution that fits. We then take ownership of project delivery through development, testing, deployment and support.
 
-[Join our Perl development team](https://opusvl.com/careers/perl-developer) to develop and maintain customer projects. We use modern Perl 5 and we're experimenting with Raku as well.
+[Join our Perl development team](https://opusvl.com/careers/perl-developer) to develop and maintain customer projects. We use modern Perl and we're experimenting with Raku as well.
 
 Please note that all developer positions are based in Rugby, UK. You'll need to have right to work in the UK and be able to attend a face to face interview.
 
