@@ -8,3 +8,4 @@ Attendees:
 
   * yanick
   * jacoby
+  * Leam - I'm good with 25 June @ 6:30 PM /1830 Eastern.
