@@ -4,7 +4,7 @@ Are you company that wants to employ more developers? Please add your name to th
 
 # Companies who are hiring right now.
 
-## [cPanel, LLC](https://job.listings.cpanel.net/?utm_source=perlconf&amp;utm_medium=referral&amp;utm_campaign=perlspon2020) [CiC Sponsor!](https://perlconference.us/tpc-2020-cloud/sponsors/)
+## [cPanel, LLC](https://job.listings.cpanel.net/?utm_source=perlconf&amp;utm_medium=referral&amp;utm_campaign=perlspon2020) - [A CiC Sponsor!](https://perlconference.us/tpc-2020-cloud/sponsors/)
 
 cPanel is a US-based company that, for the last 20+ years, has led the industry in web hosting automation software. cPanel &amp; WHM specializes in simple server management tasks, white-label customization, robust security options, system monitoring, and scaling your hosting accounts.
 
