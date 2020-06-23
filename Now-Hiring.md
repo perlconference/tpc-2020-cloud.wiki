@@ -4,12 +4,17 @@ Are you company that wants to employ more developers? Please add your name to th
 
 # Companies who are hiring right now.
 
-## [cPanel, LLC](https://job.listings.cpanel.net/?utm_source=perlconf&amp;utm_medium=referral&amp;utm_campaign=perlspon2020)
+## [cPanel, LLC](https://job.listings.cpanel.net/?utm_source=perlconf&amp;utm_medium=referral&amp;utm_campaign=perlspon2020) [CiC Sponsor!](https://perlconference.us/tpc-2020-cloud/sponsors/)
 
 cPanel is a US-based company that, for the last 20+ years, has led the industry in web hosting automation software. cPanel &amp; WHM specializes in simple server management tasks, white-label customization, robust security options, system monitoring, and scaling your hosting accounts.
 
 Developed in Perl and working in the SCRUM development methodology, cPanel seeks highly motivated development team members in their Houston location. cPanel hires people who do what they love and makes sure they love where they work. We are looking for Perl Developers, Linux Technical and Quality Assurance Analysts, Systems Administrators, Angular 7, UX/UI, PHP Application and Software Developers, and more. Apply today to join our team! Visit [our website](https://job.listings.cpanel.net/?utm_source=perlconf&amp;utm_medium=referral&amp;utm_campaign=perlspon2020) for open positions.
 
+## [Grant Street Group](https://www.GrantStreet.com/Careers)  [CiC Sponsor!](https://perlconference.us/tpc-2020-cloud/sponsors/)
+
+Grant Street Group is a growth-oriented privately held software development company that specializes in cloud-based government solutions. Our hosted Software as a Service (SaaS) applications support tax collection, electronic payments, auctions and more.  Every year we process over $20 billion in tax payments and $10 billion in e-payments. Over the past 20 years, we have hosted online auctions of financial instruments exceeding $12 trillion.
+
+We’re always on the lookout for talented Perl developers or those with strong programming experience who want to learn Perl. Visit https://www.GrantStreet.com/Careers to learn more about our current opportunities.
 
 ## [ActiveState](https://grnh.se/772329f92us)
 
