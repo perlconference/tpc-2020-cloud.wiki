@@ -1,6 +1,6 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
-* [Perl 7 Q&A](https://sched.co/cpc2) - Thursday 10AM EDT
+* [Perl 7 Q&A](https://sched.co/cpc2) - Thursday 9AM EDT
 * [Conference in the Cloud Home Page](http://www.perlconference.us/tpc-2020-cloud/)
 * [[Links To Slides|Links-To-Slides]]
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
