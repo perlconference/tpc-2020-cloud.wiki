@@ -16,7 +16,7 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [Gamers, and the programs they feel they must write](BOF---gamers-and-the-programs-they-feel-they-must-write)
 * [A gathering of all things Dancer](Dancer-BOF)
 * [Helping people understand where and how Perl people interact on what topics](https://github.com/perlconference/tpc-2020-cloud/wiki/BOF:-helping-people-understand-where-and-how-Perl-people-interact-on-what-topics) (terrible name --- suggestions welcome)
-* [Bad Movie BOF][Sched](https://sched.co/coun)
+* [[Bad Movie BOF]] [Sched](https://sched.co/coun)
 
 ## Other
 
