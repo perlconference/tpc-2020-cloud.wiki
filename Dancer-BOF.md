@@ -8,3 +8,4 @@ Attendees:
 - Jason Crome (CromeDome)
 - Peter Mottram (SysPete)
 - Josh Rabinowitz (joshr)
+- Chris White (CXW)
