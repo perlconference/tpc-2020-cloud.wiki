@@ -1,4 +1,4 @@
-When: Friday 2020-06-20 @ 10am EDT
+When: Friday 2020-06-26 @ 10am EDT
 
 CXW (cxw42) says:
 
