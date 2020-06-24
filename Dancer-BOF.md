@@ -2,7 +2,7 @@ A gathering to talk about all things Dancer!
 
 When: Thursday, June 25, 2020 @ 10am EDT
 
-Link: coming soon!
+Link: https://us02web.zoom.us/j/82531829940
 
 Attendees:
 - Jason Crome (CromeDome)
