@@ -38,4 +38,8 @@ At OpusVL we develop open source ERP applications for businesses who aspire to l
 
 Please note that all developer positions are based in Rugby, UK. You'll need to have right to work in the UK and be able to attend a face to face interview.
 
+## [Deriv Services Ltd](https://deriv.com/careers/jobs/job#72a07983-844e-471b-aeee-920dcf0d8103)
+
+We're a trading and financial services company with a long (20 year!) Perl history, actively looking for Perl developers with any level of experience - even none at all, thanks to [geekuni](https://geekuni.com/) we can provide training to get you up to speed. We have offices in Malaysia, Malta, Dubai and Paraguay, and are actively expanding - see https://deriv.com/careers/jobs/ for some other open positions.
+
 ## Your company here
