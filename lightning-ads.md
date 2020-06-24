@@ -7,4 +7,4 @@
 ## More ads
 
 * [Zing](https://metacpan.org/pod/Zing) - CPAN module, actor-model toolkit and multi-process management system
-* [BOF: The Perl conversation](https://github.com/perlconference/tpc-2020-cloud/wiki/BOF:-helping-people-understand-where-and-how-Perl-people-interact-on-what-topics)
+* [BOF: The Perl conversation](https://github.com/perlconference/tpc-2020-cloud/wiki/BOF:-helping-people-understand-where-and-how-Perl-people-interact-on-what-topics) - How to help people understand where to interact with the Perl community on specific topics
