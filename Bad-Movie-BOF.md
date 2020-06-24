@@ -4,4 +4,4 @@ Thursday evening, from 8pm to 11pm (or so) we will be showing some poor examples
 
 Please join us and enjoy!
 
-This year, Bad Movie Night is dedicated to our dear recently departed friend Jeff Goff, who has been an essential part of BMN from the beginning.
+This year, Bad Movie Night is dedicated to our dear, recently departed friend Jeff Goff, who has been an essential part of BMN from the beginning.
