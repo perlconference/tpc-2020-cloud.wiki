@@ -4,4 +4,7 @@ I have been using P5 seriously since Jan. 2017 and have a number of dists on CPA
 
 Anyone interested in discussing how we can make the ongoing Perl conversation(s) more open to new participants?
 
+Real-time curation here: https://codimd.opusvl.com/maN0kAg-RvG5vfYiismbkg#
+
 - Chris White (CXW)
+- Stuart Mackintosh (UK time)
