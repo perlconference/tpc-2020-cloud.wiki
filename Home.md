@@ -1,6 +1,5 @@
 This wiki is for planning things like social activities, BOFs, ad-hoc hackathons, and anything else that isn't an official part of the conference.
 
-* [Perl 7 Q&A](https://sched.co/cpc2) - Thursday 9AM EDT
 * [Conference in the Cloud Home Page](http://www.perlconference.us/tpc-2020-cloud/)
 * [[Links To Slides|Links-To-Slides]]
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
@@ -14,6 +13,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 
 BOF stands for Birds of a Feather. These are informal get-togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting! 
 
+* [Perl 7 Q&A](https://sched.co/cpc2) - Thursday 9AM EDT
 * [Gamers, and the programs they feel they must write](BOF---gamers-and-the-programs-they-feel-they-must-write)
 * [A gathering of all things Dancer](Dancer-BOF)
 * [Helping people understand where and how Perl people interact on what topics](https://github.com/perlconference/tpc-2020-cloud/wiki/BOF:-helping-people-understand-where-and-how-Perl-people-interact-on-what-topics) (terrible name --- suggestions welcome)
