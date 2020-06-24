@@ -5,6 +5,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [conference IRC](https://kyzn.org/2017-06-19-how-to-join-yapc-on-irc-perl-org.html)
 * [[Now Hiring|Now-Hiring]]
 * [[People looking for a Job|available-for-hire]]
+* [[Things advertised during the lighting talks|lightning-ads]]
 
 ## Hackathons
 
