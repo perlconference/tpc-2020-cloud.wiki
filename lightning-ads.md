@@ -6,4 +6,4 @@
 
 ## More ads
 
-* Recently released! Zing, actor-model toolkit and multi-process management system, https://metacpan.org/pod/Zing
+* [Zing](https://metacpan.org/pod/Zing) - CPAN module, actor-model toolkit and multi-process management system
