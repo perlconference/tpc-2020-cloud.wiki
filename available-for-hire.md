@@ -1,4 +1,4 @@
-If you company tis hiring use the [[Now Hiring|Now-Hiring]] wiki page.  If you are looking for a job enter your details here.
+If you company is hiring use the [[Now Hiring|Now-Hiring]] wiki page.  If you are looking for a job enter your details here.
 
 # Ferenc Erki
 
