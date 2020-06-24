@@ -5,3 +5,5 @@
 * [[People looking for a Job|available-for-hire]]
 
 ## More ads
+
+* Recently released! Zing, actor-model framework and multi-process management system, https://metacpan.org/pod/Zing
