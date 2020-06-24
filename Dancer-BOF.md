@@ -7,3 +7,4 @@ Link: coming soon!
 Attendees:
 - Jason Crome (CromeDome)
 - Peter Mottram (SysPete)
+- Josh Rabinowitz (joshr)
