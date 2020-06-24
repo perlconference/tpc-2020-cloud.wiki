@@ -14,6 +14,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 BOF stands for Birds of a Feather. These are informal get-togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting! 
 
 * [Gamers, and the programs they feel they must write](BOF---gamers-and-the-programs-they-feel-they-must-write)
+* [A gathering of all things Dancer](Dancer-BOF)
 
 ## Other
 
