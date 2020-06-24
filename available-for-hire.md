@@ -1,4 +1,4 @@
-If you company is hiring use the [[Now Hiring|Now-Hiring]] wiki page.  If you are looking for a job enter your details here.
+If your company is hiring use the [[Now Hiring|Now-Hiring]] wiki page.  If you are looking for a job enter your details here.
 
 # Ferenc Erki
 
@@ -7,3 +7,11 @@ Hi, I'm FErki! In the Open Source world, you might know me as the maintainer of 
 As a freelancer, I have available capacity again to serve new customers. I'd be happy to work with you on your Rex, Perl, DevOps and SRE projects. Looking forward to chat with you in [email](mailto:erkiferenc@gmail.com), on [Twitter](https://twitter.com/erkiferenc), or on [LinkedIn](https://www.linkedin.com/in/ferki/)!
 
 Hope to talk to you soon, and enjoy the conference!
+
+# Jason McIntosh
+
+Howdy all! After twelve years of freelance consulting (and three months of taking a little break), I'm ready for something new.
+
+I am open to software engineering, technical writing, or project leadership roles, full- or part-time. You can [see my two-page resume](https://jmac.org/jmac/resume/resume.pdf), or [have a look at my homepage](https://jmac.org) for a list of significant projects I've helped with and roles I've served in.
+
+At this point in my career, I am particularly interested in leadership roles, whether managerial or executive. I wish to further exercise the skills I have gained through my years of experience running both nonprofit and startup companies, and leading various open-source software projects. Please feel free to [email me](mailto:jmac@jmac.org) any time. Thank you!
