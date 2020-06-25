@@ -17,9 +17,8 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [A gathering of all things Dancer](Dancer-BOF) - Thursday 10AM EDT
 * [Gamers, and the programs they feel they must write](BOF---gamers-and-the-programs-they-feel-they-must-write) Thursday 6:30PM EDT
 * [[Bad Movie BOF]] [Sched](https://sched.co/coun) Thursday 8PM EDT
-* [Helping people understand where and how Perl people interact on what topics](https://github.com/perlconference/tpc-2020-cloud/wiki/BOF:-helping-people-understand-where-and-how-Perl-people-interact-on-what-topics) Friday 10AM EDT
-    * terrible name --- suggestions welcome
-
+* [Making Perl Conversations Accessible --- Open Forum](https://github.com/perlconference/tpc-2020-cloud/wiki/BOF:-Making-Perl-Conversations-Accessible-----Open-Forum) Friday 10AM EDT
+    * Formerly "BOF - Helping people understand where and how Perl people interact on what topics"
 ## Other
 
 * [[Special Requests|special-requests]]
