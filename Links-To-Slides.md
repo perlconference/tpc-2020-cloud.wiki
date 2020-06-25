@@ -11,6 +11,8 @@
 
 ## Lightning Talks
 
+### [MSYS2 and You](https://github.com/zmughal/talk-tpc20cic-msys2-lightning-talk) - Zaki Mughal
+
 # Day 3
 ## Full Talks
 
