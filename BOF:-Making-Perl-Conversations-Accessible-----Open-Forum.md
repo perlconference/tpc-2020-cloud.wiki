@@ -10,3 +10,13 @@ Real-time curation here: https://codimd.opusvl.com/maN0kAg-RvG5vfYiismbkg#
 
 - Chris White (CXW)
 - Stuart Mackintosh (UK time)
+
+(and per Sched:)
+
+- John Longwalker
+- Aldebaran
+- Chris Jack
+- Cameron Tauxe
+- Graham Ollis
+- mp3
+- Mark Gardner
