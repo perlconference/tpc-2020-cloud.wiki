@@ -9,3 +9,4 @@ Attendees:
 - Peter Mottram (SysPete)
 - Josh Rabinowitz (joshr)
 - Chris White (CXW)
+- Ruth Holloway (GeekRuthie)
