@@ -45,4 +45,16 @@ We're a trading and financial services company with a long (20 year!) Perl histo
 
 IntelliSurvey programs and hosts more than 200 surveys each month for leading management consultancies. We're looking for Perl developers to help us build and continually improve our proprietary survey programming language to handle complex logic and data analysis. We use modern Perl and Moose on Linux. Preference is given to local candidates (near Mission Viejo, CA), but will consider remotes. See https://www.intellisurvey.com/careers for other openings.
 
+## [Benevity](https://www.benevity.com)
+
+Benevity is the global leader in online workplace giving, matching, volunteering and community investment software, and we are seeking talented developers to join our growing technology team. On this team you will design and build innovative applications that enable our clients to give back to thousands of great causes around the world.  Many of the world’s most iconic brands rely on Spark, Benevity’s award-winning cloud solution, to power corporate “Goodness Programs” that attract, retain and engage today’s diverse workforce by connecting people to the social causes that matter to them.
+
+Benevity is a 12-year-old Canadian company with hundreds of people mostly in Calgary, Victoria, and Toronto, but also remote or several other countries.  This is a great company whose purpose is to empower goodness in the world, where people can feel good about what they are doing, and where mutual respect and inclusion is the norm.
+
+We do NOT use Perl or Raku, but the work is still good.
+
+Primary languages currently used include Java, PHP 7, Javascript, SQL, .Net, and some Python.  We run on AWS with Linux servers and Amazon Aurora MySQL DBMS, and also some Postgres, Jenkins, and other tools.  Adding new languages or tools is possible where its a good fit for a project.
+
+Current job openings are posted on the website and more are added regularly.
+
 ## Your company here
