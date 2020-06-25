@@ -8,5 +8,5 @@ Attendees:
 
   * yanick
   * jacoby
-  * Leam - I'm good with 25 June @ 6:30 PM /1830 Eastern.
+  * Leam - Our Traveller Repo:  https://github.com/makhidkarun
   * gizmo - since I opened my yap about it
