@@ -20,4 +20,4 @@
 
 ## Lightning Talks
 
-### [A quest for automation: Testing operating system builds (openQA)](https://github.com/foursixnine/stunning-octo-chainsaw/blob/master/openQA/perlconference-openqa.pdf)
+### [A quest for automation: Testing operating system builds (openQA) - Santiago Zarate](https://github.com/foursixnine/stunning-octo-chainsaw/blob/master/openQA/perlconference-openqa.pdf)
