@@ -6,6 +6,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [[Now Hiring|Now-Hiring]]
 * [[People looking for a Job|available-for-hire]]
 * [[Things advertised during the lighting talks|lightning-ads]]
+* [[Stay involved in the Perl Community|perl-community-links]]
 
 ## Hackathons
 
