@@ -9,6 +9,8 @@
 # Day 2
 ## Full Talks
 
+### [Schema Updates and How to Make Them Zero Downtime - E. Choroba](http://e-choroba.eu/20-updates)
+
 ## Lightning Talks
 
 ### [MSYS2 and You](https://github.com/zmughal/talk-tpc20cic-msys2-lightning-talk) - Zaki Mughal
