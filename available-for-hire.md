@@ -15,3 +15,7 @@ Howdy all! After twelve years of freelance consulting (and three months of takin
 I am open to software engineering, technical writing, or project leadership roles, full- or part-time. You can [see my two-page resume](https://jmac.org/jmac/resume/resume.pdf), or [have a look at my technology portfolio](https://jmac.org/hire/) for a list of significant projects I've helped with and roles I've served in. (Yes, it includes a number of Perl-based projects!)
 
 At this point in my career, I am particularly interested in leadership roles, whether managerial or executive. I wish to further exercise the skills I have gained through my years of experience running both nonprofit and startup companies, and leading various open-source software projects. Please feel free to [email me](mailto:jmac@jmac.org) any time. Thank you!
+
+# Mike Fragassi
+
+Hi everyone! If we haven't met at past conferences, I've been a Perl programmer for 25 years, and I'm looking for new challenges. For almost 20 years I've been working on custom release deployment applications for retail store environments -- DevOps, before that term even existed. And the majority of that work has been using Perl. I've done many other things, mostly on the back-end side of Linux systems. I can be reached on [Twitter](https://twitter.com/refrag), [email](mailto:mikefrag+citc@gmail.com) and my work-in-progress [LinkedIn](https://www.linkedin.com/in/michael-fragassi/). Thanks!
