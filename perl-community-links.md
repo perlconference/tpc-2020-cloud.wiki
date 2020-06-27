@@ -4,6 +4,8 @@ As mentioned at the end of the lightning talks, here are links to stay involved 
 
 * Groups in real life
    * [[Perl Mongers|https://www.pm.org/]]
+   * [[Perl Meetup (San Francisco)|https://www.meetup.com/San-Francisco-Perl/]]
+   * [[Perl Meetup (Silicon Valley)|https://www.meetup.com/SVPerl//]]
 * Online sites
    * [[Perl Community Roadmap|http://perlcommunity.org/]]
    * [[Perl Monks|https://discord.gg/Mnbj6th]]
@@ -18,6 +20,8 @@ As mentioned at the end of the lightning talks, here are links to stay involved 
 * FaceBook Groups/Pages
    * [[Perl Programmers|https://www.facebook.com/groups/perlprogrammers/]]
    * [[Perl Community|https://www.facebook.com/groups/perlcommunity/]]
+* Mailing Lists (email)
+   * [[Perl.org Mailing Lists|https://www.nntp.perl.org/group/]]
 * Twitter Groups/Pages
 
 # People to follow
