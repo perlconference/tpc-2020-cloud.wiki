@@ -20,7 +20,8 @@ As mentioned at the end of the lightning talks, here are links to stay involved 
    * [[Perl Programmers|https://www.facebook.com/groups/perlprogrammers/]]
    * [[Perl Community|https://www.facebook.com/groups/perlcommunity/]]
 * Mailing Lists (email)
-   * [[Perl.org Mailing Lists|https://www.nntp.perl.org/group/]]
+   * [[Perl.org Mailing Lists (subscribe)|https://lists.perl.org/]]
+   * [[Perl.org Mailing Lists (archive)|https://www.nntp.perl.org/group/]]
 * Twitter Groups/Pages
 
 # People to follow
