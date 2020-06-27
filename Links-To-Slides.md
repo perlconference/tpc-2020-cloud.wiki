@@ -21,3 +21,5 @@
 ## Lightning Talks
 
 ### [A quest for automation: Testing operating system builds (openQA) - Santiago Zarate](https://github.com/foursixnine/stunning-octo-chainsaw/blob/master/openQA/perlconference-openqa.pdf)
+
+### [Random Drum Fills! - Gene Boggs](http://www.ology.net/dev/drumfills/)
