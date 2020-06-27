@@ -12,3 +12,5 @@ As mentioned at the end of the lightning talks, here are links to stay involved 
 * FaceBook Groups
    * [[Perl Programmers|https://www.facebook.com/groups/perlprogrammers/]]
    * [[Perl Community|https://www.facebook.com/groups/perlcommunity/]]
+* Swag
+   * [[Shirts and stuff with the conference logo|https://www.cafepress.com/perlandrokuconference]]
