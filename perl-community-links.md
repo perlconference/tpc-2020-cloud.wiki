@@ -28,7 +28,8 @@ As mentioned at the end of the lightning talks, here are links to stay involved 
 
 Please only add yourself (or people who have told you to do it for them) to this list.  Notice to make a link work inside a table in the Github flavor of Markdown you will need a '\\' with the '|' inside the link to separate the visible part from the url.
 
-Name | LinkedIn | Twitter | FaceBook | Instagram
----- | -------- | ------- | -------- | ---------
-R Geoffrey Avery | | [[Twitter\|https://twitter.com/rgeoffrey]] | |
+Name | Sites
+---- | -----
+John Q Public | [[Twitter\|https://twitter.com]] [[LinkedIn\|https://linkedin.com]] [[FaceBook\|https://facebook.com]] [[Instagram\|https://instagram.com]] [[CPAN\|https://metacpan.org]]
+R Geoffrey Avery | [[Twitter\|https://twitter.com/rgeoffrey]]
 
