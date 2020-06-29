@@ -16,6 +16,7 @@ As mentioned at the end of the lightning talks, here are links to stay involved 
    * [[Discord/perl|https://discord.gg/Mnbj6th]]
 * Swag
    * [[Shirts and stuff with the conference logo|https://www.cafepress.com/perlandrokuconference]]
+   * [[Images to make your own|https://perlconference.us/tpc-2020-cloud/themes/]]
 * FaceBook Groups/Pages
    * [[Perl Programmers|https://www.facebook.com/groups/perlprogrammers/]]
    * [[Perl Community|https://www.facebook.com/groups/perlcommunity/]]
