@@ -19,3 +19,16 @@ At this point in my career, I am particularly interested in leadership roles, wh
 # Mike Fragassi
 
 Hi everyone! If we haven't met at past conferences, I've been a Perl programmer for 25 years, and I'm looking for new challenges, beginning in September. For almost 20 years I've been working on custom release deployment applications for retail store environments -- DevOps, before that term even existed. And the majority of that work has been using Perl. I've done many other things, mostly on the back-end side of Linux systems. I can be reached on [Twitter](https://twitter.com/refrag), [email](mailto:mikefrag+citc@gmail.com) and my work-in-progress [LinkedIn](https://www.linkedin.com/in/michael-fragassi/). Thanks!
+
+# Sudheer Murthy
+
+Hello.
+
+I am looking for a job with Perl as the main/primary language. 
+I have been using Perl for more than 10 years, mostly on personal and friends' websites.  
+Open to any position (even junior level), anywhere in the USA. Prefer online, but open to moving, if necessary. Currently based in Red Oak, TX.
+I am familiar with perl (of course), strawberry perl on windows, IIS on windows, docker [docker](https://hub.docker.com/repository/docker/a2zdotblue/c7-systemd-perl-mojo-02), shell scripting, centos 7/centos 8, MySQL, Postgresql, Mojolicious, CGI, Raspberry PI, Apache, Nginx, etc. 
+I also do hosting for my own domains (and a few friends/customers) using Virtualmin (Both on Linode/GoogleCloudPlatform and on premises).
+[email](job@goperl.com)
+
+
